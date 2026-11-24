@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Security
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 940fee4abd0e09b6bf513b5e7526d3c242bd31c7
+source-git-commit: 85b421a896fb78f5469a41c8d11131802d08910c
 workflow-type: tm+mt
-source-wordcount: '21775'
+source-wordcount: '21772'
 ht-degree: 99%
 ---
 # Data Warehouse スキーマ {#data-warehouse-schema}
@@ -5804,7 +5804,7 @@ JavaScript のカスタムイベントを使用して記録された web イベ�
 
 >[!IMPORTANT]
 >
->Marketo Measure は、2024 年半ばにこのテーブルを廃止する予定です。 自分で作成する場合は、[この SQL クエリ](/help/marketo-measure-data-warehouse/assets/BIZ_FACTS.sql)を実行してください。
+>Marketo Measureは2024年にこのテーブルを非推奨（廃止予定）にしました。 自分で作成する場合は、[この SQL クエリ](/help/marketo-measure-data-warehouse/assets/BIZ_FACTS.txt)を実行してください。
 
 <table>
   <tbody>
