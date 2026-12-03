@@ -42,19 +42,19 @@ ht-degree: 23%
 * [SFDC CampaignsとBuyer Touchpointsの同期](/help/channel-tracking-and-setup/offline-channels/legacy-processes/campaigns-and-campaign-members.md)
 * [マーケティング費用のアップロード](/help/marketing-spend/spend-management/marketing-channel-costs.md#uploading-marketing-costs)
 * [広告アカウントの再接続](/help/api-connections/utilizing-marketo-measures-api-connections/reauthorizing-connected-accounts.md)
-* [ [!DNL Marketo Measure] JavaScriptを追加しています](/help/marketo-measure-tracking/setting-up-tracking/adding-marketo-measure-script.md)
+* [&#x200B; [!DNL Marketo Measure] JavaScriptを追加しています](/help/marketo-measure-tracking/setting-up-tracking/adding-marketo-measure-script.md)
   * [Formsを除外](/help/marketo-measure-tracking/setting-up-tracking/excluding-marketo-measure-from-specific-forms.md)
 
 **レポーティング**
 
-* [ カスタムレポートタイプを [!DNL Marketo Measure]](/help/marketo-measure-salesforce-reporting/new-report-types/creating-custom-marketo-measure-report-types.md)で作成しています（カスタムリード/取引先責任者/商談フィールドでレポートする必要がある場合）
-* [ [!DNL Marketo Measure] 件のフィールドの用語集](/help/introduction-to-marketo-measure/overview-resources/glossary-of-marketo-measure-fields.md)
+* [&#x200B; カスタムレポートタイプを [!DNL Marketo Measure]](/help/marketo-measure-salesforce-reporting/new-report-types/creating-custom-marketo-measure-report-types.md)で作成しています（カスタムリード/取引先責任者/商談フィールドでレポートする必要がある場合）
+* [&#x200B; [!DNL Marketo Measure] 件のフィールドの用語集](/help/introduction-to-marketo-measure/overview-resources/glossary-of-marketo-measure-fields.md)
 
 **トラブルシューティング**
 
 * [SFDCへの [!DNL Marketo Measure]  サポート アクセスの許可](/help/miscellaneous/other-related-resources/granting-salesforce-access-to-marketo-measure-support.md)
-* お問い合わせ：[[!DNL Marketo]  サポート ](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}
+* お問い合わせ：[[!DNL Marketo]  サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}
 
 ## 動画 {#videos}
 
-[ チュートリアルのサイト ](https://experienceleague.adobe.com/ja/docs/marketo-measure-learn/tutorials/overview){target="_blank"}にアクセスして、様々なビデオトピックを確認し、Adobe Marketo Measureを最大限に活用する方法を学びましょう。
+[&#x200B; チュートリアルのサイト &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo-measure-learn/tutorials/overview){target="_blank"}にアクセスして、様々なビデオトピックを確認し、Adobe Marketo Measureを最大限に活用する方法を学びましょう。
